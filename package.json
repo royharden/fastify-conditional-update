@@ -1,0 +1,14 @@
+{
+  "name": "fastify-conditional-update",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Local synthetic note API for optimistic ETag updates. Not for publication.",
+  "license": "MIT",
+  "main": "notes-app.js",
+  "scripts": {
+    "test": "node --test test/notes.test.js"
+  },
+  "dependencies": {
+    "fastify": "5.12.7"
+  }
+}
